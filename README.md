@@ -261,6 +261,8 @@ Streetlight: ON
 ~~~
 
 ---
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-02 at 10 06 35 AM" src="https://github.com/user-attachments/assets/1c7886e2-9c39-4ac2-a643-c8dedb649fcd" />
+
 
 ## Working
 
